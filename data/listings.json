@@ -98,6 +98,11 @@
           "description": "Full-episode streaming of Korean and Asian dramas."
         },
         {
+          "name": "FreeDrama",
+          "url": "https://freedrama.ai/",
+          "description": "Free short dramas and Asian dramas with subtitles in 31 languages; no sign-up needed to watch."
+        },
+        {
           "name": "GoPlay",
           "url": "https://goplay.su/",
           "description": "Free movie and series streaming with multi-server support."
