@@ -26,6 +26,7 @@ sidebar_position: 2
 - 🎥 [Tvids](https://www.tvids.net/) - Streaming platform with an easy-to-browse, user-friendly interface.
 - 🎥 [Sereal](https://www.sereal.com) - Curated streaming service with neatly organized content categories.
 - 🎥 [DramaFull](https://dramafull.co/) - Full-episode streaming of Korean and Asian dramas.
+- 🎥 [FreeDrama](https://freedrama.ai/) - Free short dramas and Asian dramas with subtitles in 31 languages; no sign-up needed to watch.
 - 🎥 [GoPlay](https://goplay.su/) - Free movie and series streaming with multi-server support.
 - 🎥 [Cinevez](https://www.cinevez.foo/) - Modern streaming service with well-organized genre categories.
 - 🎥 [FlyStream](https://flystream.net/) - Movies, series, and anime with multiple servers per title, up to 4K, subtitles, and watch parties.
