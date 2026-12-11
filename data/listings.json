@@ -294,6 +294,11 @@
           "description": "Adult webtoon and manga reader with frequent updates."
         },
         {
+          "name": "myjoyu",
+          "url": "https://myjoyu.com",
+          "description": "Japanese adult video database (18+): performers, works, price history, with API and MCP server."
+        },
+        {
           "name": "nhentai",
           "url": "https://nhentai.net",
           "description": "Large archive of doujinshi and adult manga with tagging support."
