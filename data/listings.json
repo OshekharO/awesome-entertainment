@@ -277,6 +277,11 @@
           "name": "Animepahe",
           "url": "https://animepahe.ru/",
           "description": "Compressed high-quality video ideal for users with limited bandwidth."
+        },
+        {
+          "name": "vivyTV",
+          "url": "https://vivyv.com",
+          "description": "A small anime streaming site I built myself. No ads, no popups, just open and watch."
         }
       ]
     },
