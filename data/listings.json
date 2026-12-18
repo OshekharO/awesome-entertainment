@@ -116,6 +116,11 @@
           "name": "FlyStream",
           "url": "https://flystream.net/",
           "description": "Movies, series, and anime with multiple servers per title, up to 4K, subtitles, and watch parties."
+        },
+        {
+          "name": "kstream",
+          "url": "https://kdesa.stream/",
+          "description": "Free browser-based platform combining movie and TV streaming with manga reading."
         }
       ]
     },
@@ -332,6 +337,11 @@
           "name": "Haho",
           "url": "https://haho.moe",
           "description": "Adult manga and manhwa platform with a clean reading layout."
+        },
+        {
+          "name": "HentaiRead",
+          "url": "https://hentairead.ws/",
+          "description": "English-language adult manga, doujinshi, and comic reader with advanced search, genre and tag filters, bookmarks, and reading history."
         }
       ]
     },

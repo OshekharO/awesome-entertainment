@@ -58,6 +58,7 @@
 - 🎥 [GoPlay](https://goplay.su/) - Free movie and series streaming with multi-server support.
 - 🎥 [Cinevez](https://www.cinevez.foo/) - Modern streaming service with well-organized genre categories.
 - 🎥 [FlyStream](https://flystream.net/) - Movies, series, and anime with multiple servers per title, up to 4K, subtitles, and watch parties.
+- 🎥 [kstream](https://kdesa.stream/) - Free browser-based platform combining movie and TV streaming with manga reading.
 
 [↑ Back to top](#-table-of-contents)
 ---
@@ -130,6 +131,7 @@
 - 🔞 [Toonily](https://toonily.me) - Adult manhwa platform with high-quality scans and regular updates.
 - 🔞 [Hanime](https://hanime.tv) - Adult anime streaming with HD quality and organized categories.
 - 🔞 [Haho](https://haho.moe) - Adult manga and manhwa platform with a clean reading layout.
+- 🔞 [HentaiRead](https://hentairead.ws/) - English-language adult manga, doujinshi, and comic reader with advanced search, genre and tag filters, bookmarks, and reading history.
 
 [↑ Back to top](#-table-of-contents)
 ---
