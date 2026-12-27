@@ -153,6 +153,7 @@
 - 📱 [TachiyomiSY](https://github.com/jobobby04/TachiyomiSY) - Extended Tachiyomi fork with enhanced source support and tracking options.
 - 📱 [Myne](https://github.com/Pool-Of-Tears/Myne) - Open Library e-book downloader and reader with Material Design.
 - 📱 [Hayai](https://github.com/HayaiApp/hayai) - cherry-picks pieces from across the Tachiyomi ecosystem and adds first-class novel support.
+- 📱 [Ciallo Reader](https://github.com/roxycon-dev/Ciallo-Reader) - Android novel, manga & ebook reader with multi-source search, offline downloads and WebDAV sync.
 
 [↑ Back to top](#-table-of-contents)
 ---

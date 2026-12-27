@@ -416,6 +416,11 @@
           "name": "Hayai",
           "url": "https://github.com/HayaiApp/hayai",
           "description": "cherry-picks pieces from across the Tachiyomi ecosystem and adds first-class novel support."
+          },
+        {
+          "name": "Ciallo Reader",
+          "url": "https://github.com/roxycon-dev/Ciallo-Reader",
+          "description": "Android novel, manga & ebook reader with multi-source search, offline downloads and WebDAV sync."
         }
       ]
     },
