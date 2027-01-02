@@ -132,6 +132,7 @@
 - 🔞 [Hanime](https://hanime.tv) - Adult anime streaming with HD quality and organized categories.
 - 🔞 [Haho](https://haho.moe) - Adult manga and manhwa platform with a clean reading layout.
 - 🔞 [HentaiRead](https://hentairead.ws/) - English-language adult manga, doujinshi, and comic reader with advanced search, genre and tag filters, bookmarks, and reading history.
+- 🔞 [LewdMap](https://lewdmap.com/?c=idx_aw_ent) - Free multilingual 18+ adult site directory and web/Android app covering hentai manga, doujinshi, anime, galleries, and video with no registration required.
 
 [↑ Back to top](#-table-of-contents)
 ---
